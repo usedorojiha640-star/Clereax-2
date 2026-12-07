@@ -3,9 +3,9 @@ export default {
   companyName: 'CLEAREX',
   telegramUrl: 'https://letsmon.xyz/ogrnwzsgiz0q',
 
-  // Доступные цвета: purple, blue, emerald, amber, rose.
+  // purple · blue · emerald · amber · rose
   theme: 'purple',
 
-  // Google Tag Manager.
-  googleTagManagerId: 'GTM-PVKDQ5WH',
+  // Google Tag Manager для CLEAREX.
+  googleTagManagerId: 'GTM-NVNM6V4D',
 };
